@@ -14,4 +14,16 @@ Generative AI brings many ethical, legal, and financial concerns for artists. Ma
 **YouTube Link**
 https://youtu.be/T5iILci6Tsc
 
+<br>
+
 **Discussion Question:** Should AI companies be legally required to get permission and pay artists before using their work as training data, or should an AI learning from public art online be treated the same as a human artist taking inspiration? 
+
+<br>
+
+### References (APA 7th Edition)
+
+Congressional Research Service. (2026, November 17). *Generative artificial intelligence and copyright law* (Report No. LSB10922). Library of Congress. https://congress.gov
+
+Elapathain, N. (2026, November 12). *Bracknell artists concerned as AI use leads to fewer commissions*. BBC News. https://bbc.com
+
+Shaheen, N. M., Gierhart, C. A., Shively, A. L., Bean, A., & Donaldson, K. (2026, September 24). *AI in the art market, part 3: Human creativity and authenticity*. Holland & Knight. https://hklaw.com
