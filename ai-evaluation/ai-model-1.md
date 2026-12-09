@@ -1,6 +1,61 @@
 # ChatGPT 
 
 ## Prompt 1
+Act as a supportive college instructor evaluating a student group project for a 1st-semester introductory course on programming tools and artificial intelligence (CEP146). Keep in mind that students are beginners learning GitHub workflows, video creation, and AI evaluation for the first time. The project is intended for a general audience curious about current AI events, generative AI, and industry ethics, without requiring a technical background.
+
+Please review our group project at the links below and suggest a grade using the rubric provided.
+
+GitHub Repository: https://github.com/AryanaC7/CEP146-Project2
+
+YouTube Video: https://youtu.be/T5iILci6Tsc
+
+## How to Approach This Evaluation
+
+* Grade Fairly for 1st-Semester Beginners: Focus on whether our AI topic is recent, accurate, and clearly explained for everyday people, while crediting visible effort across our repository and video.
+* Verify Key Rules & Evidence: Check core requirements (such as the 2:30–3:00 minute video limit, full team participation without AI voices, and required repo files) and back up your feedback with specific file names, README details, and video timestamps.
+* Treat Pending & Unclickable Items Fairly: Keep in mind that the AI evaluation logs and reflection file are added after this review, and that some GitHub tabs (like Insights, Branches, or Discussions) may not open directly from the main link.
+
+## Grading Rubric (25 points per category, 100 points total)
+
+### 1. Content & Presentation (25 points)
+* Is the AI topic recent (within the last 6–12 months)?
+* Is the information accurate and well-explained in simple, clear language?
+* Is the video organized and within the 2:30–3:00 minute time limit?
+* Does the group explain why this AI topic matters to society?
+* Does the video end with a thoughtful discussion question?
+* Do all team members participate in the video?
+
+### 2. GitHub Collaboration (25 points)
+* Is the repository organized and easy to navigate?
+* Did all team members make commits?
+* Are GitHub Issues, branches, and pull requests used?
+* Does the README contain all required information (team names, topic summary, YouTube link, discussion question, sources)?
+* Is the Discussion board used for team communication or peer responses?
+
+### 3. AI Evaluation Setup (25 points)
+* Did the group submit to 2 different AI models?
+* Are the full prompts saved and visible in the repository?
+* Is the rubric included in the prompt so the AI has context?
+* Is the AI's full response saved alongside the prompt?
+* Is the prompt specific and thoughtful, or is it vague and generic?
+
+### 4. Reflection Quality (25 points)
+* Does the reflection compare the two AI grading results?
+* Does the group share a clear opinion about whether they agree with the AI's suggested grade?
+* Does the group reflect on how AI helped or did not help during their research?
+* Is the reflection honest and specific, with real examples?
+
+## Required Output Format
+
+Please provide:
+1. Scorecard Table: Each of the 4 categories, a score out of 25, and a 1-sentence reason for each score.
+2. Total Grade: A total score out of 100 and corresponding letter grade.
+3. Criterion-by-Criterion Breakdown: Brief bullet points addressing each rubric item using specific examples from our repo and video.
+4. Top 3 Specific Strengths: Concrete highlights of what our project did well.
+5. Top 3 Areas to Improve: Actionable suggestions we can use to strengthen our project.
+6. Additional Comments: Any other helpful feedback or observations.
+
+## Response 1
 
 # CEP146 Project 2 – Group Project Evaluation
 
