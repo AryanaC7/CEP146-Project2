@@ -1,1 +1,188 @@
+# ChatGPT 
+
+## Prompt 1
+
+### CEP146 Project 2 – Group Project Evaluation
+Project topic: Ethical and Legal Challenges of Generative AI in Art: Consent, Copyright Rules, and Creative Livelihoods
+Evaluation perspective: First-semester CEP146 introductory programming and AI course.
+I will evaluate this as a beginner-level group project, giving credit for effort, collaboration, clear communication, and understanding of AI ethics rather than expecting professional-level GitHub or video-production skills.
+Initial repository observations
+Your GitHub repository contains several important project files:
+•	README.md – includes the project title, all three team members, project summary, YouTube link, discussion question, and references.
+•	JK-research.md – research material.
+•	Video-Script.docx – video script.
+•	CEP-project2 - AI Art Ethics.pdf – project document.
+•	Video Project 2.mp4 – video file.
+•	LICENSE – repository licensing information.
+The README identifies Amina Siddiqi, Aryana Chen, and Jasdeep Kaur as team members. It also includes three references dated September, November, and November 2026, making the topic particularly relevant to current AI discussions.
+These are good signs of project organization and research effort. 
+AryanaC7/CEP146-Project2 · GitHub
+### 1. Scorecard table
+Provisional assessment based on the publicly accessible repository and evidence I could inspect on December 8, 2026.
+Category	Score	Reason
+Content & Presentation	19/25	Relevant and current AI ethics topic, good research, and a meaningful discussion question, although video requirements could not all be independently verified.
+GitHub Collaboration	20/25	Organized repository, 15 commits, team communication, an issue, and completed pull requests, with some collaboration evidence still needing verification.
+AI Evaluation Setup	14/25	The project has an AI-grading task assigned to all three members, but the actual prompts and two model responses are not yet visible.
+Reflection Quality	14/25	Reflection is still pending, so the score is provisional rather than a judgment of reflection work that has not yet been submitted.
+Total	67/100	Provisional grade
+Suggested current grade
+67%
+C – Provisional
+Using a typical Ontario college grading scale. The final grade may change after the remaining work is uploaded.
+Important fairness note: I would not treat the 67% as your final expected grade. The AI evaluation logs and reflection are specifically identified as pending. Once those are completed, your group has a reasonable opportunity to move into the 75–85% range, depending on their quality and the video requirements.
+2. Criterion-by-criterion breakdown
+Category 1: Content & Presentation – 19/25
+1. Is the AI topic recent?
+•	Yes. Your topic addresses current debates about generative AI, copyright, artist consent, and the financial impact on creative workers.
+•	Your research includes three 2026 sources:
+o	Congressional Research Service, November 17, 2026.
+o	BBC News, November 12, 2026.
+o	Holland & Knight, September 24, 2026.
+•	These dates fit the required 6–12-month period. 
+GitHub+1
+2. Is the information accurate and explained clearly?
+•	Your research explains difficult ideas in understandable sections.
+•	For example, JK-research.md explains how AI companies collect artwork for training, how AI can imitate artistic styles, and why artists are concerned about losing paid opportunities.
+•	The explanation of human authorship and copyright is useful for beginners.
+•	One improvement would be to explain that copyright rules differ between countries. Your research mainly discusses United States law, so it should not sound like every rule automatically applies in Canada.
+•	Some claims, particularly the number of copyright lawsuits, should be supported with direct links to the specific report or source.
+3. Is the video organized and within 2:30–3:00 minutes?
+•	Your repository contains Video-Script.docx and Video Project 2.mp4, showing that you prepared supporting materials.
+•	However, I could not reliably play the linked YouTube video or inspect its timestamps.
+•	Therefore, I cannot confirm its exact duration, pacing, or organization.
+•	Make sure the final uploaded video is between 2:30 and 3:00 minutes.
+4. Does the group explain why the topic matters to society?
+•	Yes, this is one of your stronger research areas.
+•	Your research explains that AI-generated artwork can affect independent artists, creative careers, cultural expression, and public trust.
+•	The section titled Why This Topic Matters to Society directly addresses this requirement.
+5. Does the video end with a thoughtful discussion question?
+- Yes, your README includes a strong question:
+"Should AI companies be legally required to get permission and pay artists before using their work as training data, or should an AI learning from public art online be treated the same as a human artist taking inspiration?"
+- This is a good question because it encourages people to consider both sides of the issue rather than simply agreeing with one opinion. 
+GitHub
+6. Do all team members participate in the video?
+•	Your README identifies three team members.
+•	However, I could not verify each person's appearance or speaking participation in the video.
+•	Ensure all three members speak during the presentation and use their own voices rather than AI-generated narration.
+Category 2: GitHub Collaboration – 20/25
+1. Is the repository organized and easy to navigate?
+•	Yes. Your repository has a manageable structure.
+•	The files are clearly named and include research, a script, a PDF, a video, and a README.
+•	This makes it relatively easy for someone unfamiliar with the project to understand what your group created.
+2. Did all team members make commits?
+•	The repository shows 15 commits.
+•	However, I could not independently verify the individual commit contributions of all three members.
+•	Make sure each team member has contributed through their own GitHub account.
+3. Are GitHub Issues, branches, and pull requests used?
+•	Issues: Yes. Issue #7, Get graded by AI and write reflection, was created on November 30 and assigned to all three team members on December 7. 
+GitHub+1
+•	Pull requests: Yes. The repository shows four closed pull requests and no open pull requests. 
+GitHub
+•	Branches: I could not independently inspect the branch history, so I would not assume that branches were either used or unused.
+4. Does the README contain all required information?
+•	Team members: Yes.
+•	Topic summary: Yes.
+•	YouTube link: Yes.
+•	Discussion question: Yes.
+•	References: Yes.
+•	Overall, your README covers the main required information.
+One improvement is to provide direct links to the actual articles and reports instead of linking only to general websites such as bbc.com, congress.gov, and hklaw.com.
+5. Is the Discussion board used?
+•	Yes. Your repository has a pinned welcome discussion and a Getting started discussion.
+•	The Getting started discussion contains two responses from team members.
+•	The replies show communication about completing the research, video, AI grading, and reflection tasks. 
+GitHub+1
+This is good evidence of teamwork and planning.
+Category 3: AI Evaluation Setup – 14/25
+1. Did the group submit the project to two different AI models?
+•	Not yet verifiable from the files currently visible in the repository.
+•	Since you explained that the evaluation logs will be added after this review, I would leave this requirement pending.
+2. Are the full prompts saved in the repository?
+•	I could not find the completed AI evaluation prompts in the current file listing.
+•	Upload both complete prompts when you finish.
+3. Is the rubric included in the prompts?
+•	This is important because the AI needs the same grading criteria to evaluate your project fairly.
+•	Include the complete 100-point rubric in both prompts.
+4. Are the AI's full responses saved alongside the prompts?
+•	Not visible in the current repository.
+•	Save the complete responses rather than only screenshots or short summaries.
+5. Are the prompts specific and thoughtful?
+•	Your planned evaluation task is a good opportunity to test whether different AI models assess the same project differently.
+•	Make sure both models receive identical instructions, project links, and grading criteria.
+•	This will make the comparison more meaningful.
+Category 4: Reflection Quality – 14/25
+1. Does the reflection compare the two AI grading results?
+•	The reflection has not yet been uploaded, so this cannot be evaluated.
+•	Compare the scores and explain where the two AI models agreed or disagreed.
+2. Does the group share an opinion about the suggested grades?
+•	This needs to be included in the reflection.
+•	Explain whether you agree with each AI's grade and give reasons based on your actual work.
+3. Does the group reflect on how AI helped during research?
+•	Your JK-research.md demonstrates research into several AI ethics issues.
+•	However, the reflection should explain how AI actually helped your group research, organize information, or understand the topic.
+•	Also explain where you needed to verify or correct AI-generated information.
+4. Is the reflection honest and specific?
+•	This is still pending.
+•	Avoid writing only that AI was helpful or that the AI grading was accurate.
+•	Include specific examples of what AI did well and where its feedback was incomplete or incorrect.
+3. Top 3 specific strengths
+1. Excellent choice of a current AI topic
+Your group selected an issue that is relevant to society right now. Generative AI and its impact on artists is an important topic because it connects technology with copyright, fairness, employment, and human creativity.
+2. Strong research and supporting materials
+Your JK-research.md file is well organized into sections covering:
+•	Artist consent and copyright.
+•	AI-generated artwork and style imitation.
+•	Copyright lawsuits and legal challenges.
+•	Financial impacts on artists.
+•	Possible solutions and industry regulations.
+This demonstrates that your group explored different sides of the issue instead of focusing on only one problem.
+3. Good use of GitHub collaboration features
+Your group made an effort to use GitHub beyond simply uploading files. The 15 commits, four closed pull requests, discussions, and assigned issue show that you explored several collaboration features.
+For a first-semester programming course, this is a positive achievement.
+4. Top 3 areas to improve
+1. Strengthen your source references
+Your research is good, but some references link only to the main website instead of the actual article or report.
+For example, instead of linking to bbc.com, include the direct link to the BBC article about artists experiencing fewer commissions because of AI.
+This will make your research easier to verify and more professional.
+2. Complete the AI evaluation and reflection carefully
+This is probably the most important remaining part of your assignment.
+I recommend:
+•	Submit your project to two different AI models.
+•	Give both models the exact same instructions and rubric.
+•	Save the complete prompts and responses.
+•	Compare their suggested grades.
+•	Explain whether you agree with their feedback, using examples from your project.
+Do not simply copy the AI responses into your reflection. Show your own understanding and opinions.
+3. Verify the video requirements
+Before submitting the final version, check:
+•	The video is between 2:30 and 3:00 minutes.
+•	All three team members speak.
+•	Everyone uses their own voice.
+•	The presentation is understandable to someone without an AI or technical background.
+•	The ending includes your discussion question.
+These are important requirements, and I could not independently verify them from the accessible video link.
+5. Additional comments
+Overall instructor feedback
+Your project demonstrates a good understanding of the ethical challenges surrounding generative AI. I particularly like that your group did not simply explain what generative AI is, but explored how it affects real people, especially artists who depend on their creative work for income.
+Your research is also structured logically. You move from explaining the ethical problem to discussing copyright, financial consequences, and possible solutions.
+For an introductory CEP146 course, this is a good direction.
+One additional point: because your project focuses heavily on copyright, I would encourage you to distinguish between what is legally established and what is still being debated. For example, AI training and fair use are complicated legal issues, and the outcome can depend on the jurisdiction and specific circumstances.
+What could raise your grade?
+Remaining task	Why it matters
+Upload two AI prompts	Demonstrates proper AI evaluation setup
+Upload two complete AI responses	Provides evidence for comparison
+Complete the reflection	Demonstrates critical thinking
+Verify video requirements	Ensures all presentation criteria are satisfied
+Check individual commits	Demonstrates equal participation
+Final instructor-style assessment
+My overall impression
+Your group has established a solid foundation. The topic is relevant, the research is detailed, and the repository demonstrates genuine effort to learn GitHub collaboration tools.
+The biggest remaining opportunity is to demonstrate critical thinking through the AI evaluation and reflection. These sections should show that your group can evaluate AI rather than simply depend on it.
+Current provisional score
+67/100
+Potential after completion
+75–85/100
+The potential range is an estimate, not a guaranteed grade. It assumes the remaining requirements are completed successfully.
+My final advice: Don't underestimate the work you have already completed. For students learning GitHub, AI evaluation, and video creation for the first time, your group has demonstrated a good effort. Focus on completing the remaining two sections and checking the video requirements before final submission.
+Evaluation limitation: This is an independent, provisional assessment of the publicly accessible project materials, not an official course grade. The video playback and individual commit histories could not be independently verified, so I have avoided inventing video timestamps or claiming that unverified requirements were satisfied.
 
