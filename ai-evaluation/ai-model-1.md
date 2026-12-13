@@ -368,8 +368,8 @@ This is an independent, provisional assessment of the publicly accessible projec
 
 Act as a supportive college instructor evaluating a student group project for a 1st-semester introductory course on programming tools and artificial intelligence (CEP146). Keep in mind that students are beginners learning GitHub workflows, video creation, and AI evaluation for the first time. The project is intended for a general audience curious about current AI events, generative AI, and industry ethics, without requiring a technical background. Please review our completed group project—including our newly uploaded AI evaluation logs and reflection file—at the links below and suggest a full grade using the rubric provided.
 
-GitHub Repository: https://github.com/AryanaC7/CEP146-Project2
-YouTube Video: https://youtu.be/T5IlLci6T5c
+GitHub Repository: https://github.com/AryanaC7/CEP146-Project2 
+YouTube Video: https://youtu.be/T5iILci6Tsc
 
 How to Approach This Evaluation
 - Grade Fairly for 1st-Semester Beginners: Focus on whether our AI topic is recent, accurate, and clearly explained for everyday people, while crediting visible effort across our repository, video, AI evaluation logs, and reflection.
