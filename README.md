@@ -25,7 +25,9 @@ https://youtu.be/T5iILci6Tsc
 
 **Links to AI Evaluation files**
 
+https://github.com/AryanaC7/CEP146-Project2/blob/main/ai-evaluation/ai-model-1.md
 
+https://github.com/AryanaC7/CEP146-Project2/blob/main/ai-evaluation/ai-model-2.md
 
 <br>
 
