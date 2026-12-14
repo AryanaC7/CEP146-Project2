@@ -434,3 +434,215 @@ Evaluate the following:
 - Does the reflection compare the grading results from the two AI models?
 - Does the group clearly explain whether they agree or disagree with the AI-suggested grades?
 - Does the group reflect
+
+## Response 2
+## 2. Detailed Evidence and Grading Notes
+
+A few important details from the latest inspection:
+
+- The README includes the project title, team information, project summary, YouTube link, discussion question, and three 2026 references.
+- The research document contains 52 lines and covers the ethical dilemma, copyright, lawsuits, financial impacts, societal importance, and possible solutions.
+- GitHub shows 15 commits, one open issue, and four closed pull requests.
+- The Discussions page shows three discussions, including *Getting Started* with two replies.
+
+## 3. Top 3 Specific Strengths
+
+1. **Relevant and Current Topic:** Your group addresses an important issue involving AI technology, copyright, artists' rights, and creative employment.
+2. **Well-Organized Research:** Your research document explains several perspectives and connects technical developments to real-world consequences.
+3. **Practical GitHub Experience:** Your group has used commits, issues, pull requests, and discussions, demonstrating experience with collaborative project development.
+
+## 4. Top 3 Areas to Improve
+
+1. **Make All Final Deliverables Accessible:** Ensure both AI evaluation logs and the reflection are committed to the public `main` branch.
+2. **Improve References:** Include direct article URLs and clarify which legal claims concern US law versus Canadian law.
+3. **Strengthen Presentation Evidence:** Make sure the video meets the required duration and clearly demonstrates participation from every team member.
+
+## 5. Additional Comments
+
+### Video Verification
+
+[Open your submitted YouTube video](https://youtu.be/T5iILci6Tsc).
+
+I could not retrieve its playback or duration information during this inspection. Therefore, I cannot provide reliable timestamps for the introduction, individual speakers, or final discussion question.
+
+### Repository Access Limitations
+
+| GitHub Section | Result |
+|---|---|
+| Main repository | Accessible |
+| README | Accessible |
+| Research document | Accessible |
+| Issues | Accessible |
+| Pull requests | Accessible |
+| Discussions | Partially accessible |
+| Branches | Could not open |
+| AI evaluation logs | Not visible in main-branch listing |
+| Reflection file | Not visible in main-branch listing |
+
+### Final Instructor Comment
+
+Your group has completed a meaningful amount of work, particularly in research and learning GitHub collaboration. I would give positive recognition for choosing a relevant topic and explaining why generative AI raises important questions for artists and society.
+
+However, I cannot honestly claim to have evaluated the newly uploaded AI logs and reflection because they are not appearing in the repository's accessible main-branch listing.
+
+**To finish the grading accurately, please provide the direct links to these two files:**
+
+- AI evaluation logs (both model prompts and full responses).
+- Group reflection document.
+
+With those documents, I can award actual marks for Categories 3 and 4 rather than treating inaccessible work as completed or missing.
+
+I would rather give you a fair grade based on your real submissions than invent scores for work I cannot inspect.
+
+## Prompt 3
+## AI Evaluation Links
+
+- [AI Model 1 Evaluation](https://github.com/AryanaC7/CEP146-Project2/blob/ai-evaluation/ai-evaluation/ai-model-1.md)
+- [AI Model 2 Evaluation](https://github.com/AryanaC7/CEP146-Project2/blob/ai-evaluation/ai-evaluation/ai-model-2.md)
+
+## Reflection Links
+
+- [Jasdeep's Reflection](https://github.com/AryanaC7/CEP146-Project2/blob/Reflection/JasdeepReflection.md)
+- [Aryana's Reflection](https://github.com/AryanaC7/CEP146-Project2/blob/Reflection/AryanaReflection.md)
+- [Amina's Reflection](https://github.com/AryanaC7/CEP146-Project2/blob/Reflection/AminaReflection.md)
+
+## Response 3
+
+# CEP146 Project 2 – Updated Evaluation
+
+**Project:** *Ethical and Legal Challenges of Generative AI in Art: Consent, Copyright Rules, and Creative Livelihoods*
+
+## 1. Updated Scorecard
+
+| Rubric Category | Score |
+|---|---:|
+| 1. Content & Presentation | 19/25 |
+| 2. GitHub Collaboration | 20/25 |
+| 3. AI Evaluation Setup | 24/25 |
+| 4. Reflection Quality | 22/25 |
+| **Total** | **85/100** |
+
+**Overall Suggested Grade: B**
+
+**Final Score: 85/100**
+
+A strong project for a first-semester introductory course. Letter-grade equivalents can vary by institution.
+
+## 2. Detailed Evaluation
+
+### Category 1: Content & Presentation — 19/25
+
+**Strengths**
+
+- Your topic is current and relevant to society.
+- Your research explains copyright, AI training data, artistic style imitation, and the effects of AI on artists.
+- The research includes a section explaining why the topic matters to society.
+- Your closing discussion question encourages viewers to consider both sides of the issue.
+
+**Areas to Improve**
+
+- The README should include direct links to the actual articles rather than only general website addresses.
+- The research could explain the differences between Canadian and American copyright law.
+- The video evaluation records indicate that one person narrates the presentation rather than all three members participating.
+- The video is reported as 2 minutes and 31 seconds, which is within the required 2:30–3:00 range.
+
+### Category 2: GitHub Collaboration — 20/25
+
+**Strengths**
+
+- Your repository includes a README, research document, presentation script, PDF, and video.
+- The repository shows 15 commits.
+- You used GitHub Issues and pull requests, with four closed pull requests.
+- Your group also used Discussions to communicate and organize project tasks.
+
+**Areas to Improve**
+
+- Provide clearer evidence that every member contributed commits.
+- Include direct links to research sources in the README.
+- Continue improving branch organization and documentation.
+
+The repository demonstrates a good effort to use GitHub collaboration tools rather than simply uploading the final files.
+
+### Category 3: AI Evaluation Setup — 24/25
+
+**Strong Performance**
+
+I reviewed both submitted files:
+
+- [ChatGPT Evaluation – ai-model-1.md](https://github.com/AryanaC7/CEP146-Project2/blob/ai-evaluation/ai-evaluation/ai-model-1.md)
+- [Gemini Evaluation – ai-model-2.md](https://github.com/AryanaC7/CEP146-Project2/blob/ai-evaluation/ai-evaluation/ai-model-2.md)
+
+**What Your Group Did Well:**
+
+- You used two different AI models: ChatGPT and Google Gemini.
+- You saved the prompts and responses in separate Markdown files.
+- Both prompts include the four-category grading rubric.
+- You gave the AI models clear instructions to evaluate the project fairly for first-semester students.
+- You included a second evaluation prompt asking the models to assess the completed project, including the newly uploaded reflection and evaluation files.
+- You preserved detailed evaluation responses instead of only providing screenshots or short summaries.
+
+**Small Area to Improve:**
+
+It would be helpful to identify the exact model versions where available and clearly label the first and second evaluation rounds so the reader can distinguish the provisional grades from the later evaluations.
+
+**Why 24/25?**
+
+Your group followed almost all the requirements and provided strong evidence of completing the AI evaluation process.
+
+### Category 4: Reflection Quality — 22/25
+
+I reviewed all three reflection files:
+
+- [Jasdeep's Reflection](https://github.com/AryanaC7/CEP146-Project2/blob/Reflection/JasdeepReflection.md)
+- [Aryana's Reflection](https://github.com/AryanaC7/CEP146-Project2/blob/Reflection/AryanaReflection.md)
+- [Amina's Reflection](https://github.com/AryanaC7/CEP146-Project2/blob/Reflection/AminaReflection.md)
+
+**What Your Group Did Well:**
+
+1. **Compared Two AI Models:** Your reflections explain that ChatGPT gave an initial provisional grade of 67/100, while Gemini gave 53/100.
+
+2. **Explained the Differences:** You recognized that ChatGPT could inspect the GitHub repository, while Gemini had difficulty accessing it. Gemini provided more detailed video feedback, including timestamps.
+
+3. **Shared Personal Opinions:** Your reflections explain why you considered ChatGPT's initial grade more reliable for GitHub collaboration and why the AI grades were not necessarily fair.
+
+4. **Included Real Examples:** Jasdeep's reflection describes how AI initially suggested outdated sources from 2024 and May 2025. The group checked the dates and replaced them with more recent sources.
+
+5. **Discussed the Limitations of AI:** Amina explains that Gemini could not properly access the repository, while Jasdeep describes the need to verify publication dates, sources, and information independently.
+
+**Areas to Improve:**
+
+- Aryana's reflection is noticeably shorter than the other two and does not include the same detailed section about AI research assistance.
+- Some answers in Amina's reflection could provide more specific examples instead of general statements.
+- All three reflections would benefit from explaining one specific way AI-generated information was checked or corrected.
+
+**Why 22/25?**
+
+The reflections demonstrate genuine thought and understanding, but the level of detail is not consistent across all three submissions.
+
+## 3. Top Three Strengths
+
+1. **Interesting and Relevant Topic:** Your group selected an important AI issue that connects technology, copyright, artists' rights, and employment.
+
+2. **Good Use of GitHub:** You explored commits, issues, pull requests, discussions, and repository organization.
+
+3. **Strong AI Evaluation and Reflection:** You compared two different AI models, identified their limitations, and explained why their grades differed.
+
+## 4. Top Three Areas to Improve
+
+1. Make sure all three group members participate in the video.
+2. Add direct links to the original research articles and explain Canadian copyright considerations.
+3. Make the individual reflections equally detailed, with specific examples of how AI helped and where its information needed checking.
+
+## 5. Final Instructor Comments
+
+Your group has completed a strong project that demonstrates effort, teamwork, and a good understanding of generative AI and its ethical challenges.
+
+One particularly positive aspect is that you did not simply accept the grades provided by ChatGPT and Gemini. You compared their results, questioned their limitations, and explained why access to project materials affected their evaluations. That is an important lesson when using AI tools: their responses can be useful, but they still need human review and judgment.
+
+For first-semester students learning GitHub collaboration, video production, and AI evaluation, this is a solid achievement.
+
+## Final Suggested Grade: 85/100
+
+**B – Strong Work**
+
+Your group has demonstrated good understanding, collaboration, and reflection. The main opportunities for improvement are video participation, source documentation, and consistency across individual reflections.
